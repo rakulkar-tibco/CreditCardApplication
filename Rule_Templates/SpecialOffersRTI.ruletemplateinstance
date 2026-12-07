@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RuleTemplateInstance id="45BF1B6B-DD12-A0F6-4745-C93362656785" name="SpecialOffersRTI" implementsPath="/Rule_Templates/SpecialOffers" priority="5" description="SpecialOffersRTI">
+  <filter id="1538f164-9a91-4f42-b7b2-19a1e9682116" matchType="any">
+    <filter id="3db5c38f-67d9-4a03-840a-410dbfdd1712" operator="equals">
+      <link type="int" name="applicant.Age"/>
+      <filterValue value="21"/>
+    </filter>
+  </filter>
+  <actions>
+    <command actionType="modify" type="/Concepts/CreditCard.concept" alias="card">
+      <filter id="f531f8b2-e777-40dd-9953-19e2b1cae814" operator="set to">
+        <link type="double" name="InterestRate"/>
+        <filterValue value="12.5"/>
+      </filter>
+      <filter id="9360fe68-2c8b-42e1-9eb3-1ef64c14b277" operator="set to">
+        <link type="double" name="DefaultRate"/>
+        <filterValue value="11.75"/>
+      </filter>
+    </command>
+  </actions>
+</RuleTemplateInstance>

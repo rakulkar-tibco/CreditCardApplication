@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RuleTemplateInstance id="1F7DED30-5EC6-8B8B-3727-A75242F94F54" name="PreScreenRTI" implementsPath="/Rule_Templates/Applicant_PreScreen" priority="5" description="PreScreenRTI">
+    <binding id="minimumIncome" value="1000"/>
+    <binding id="minimumAge" value="20"/>
+    <binding id="creditType" value="Installment"/>
+</RuleTemplateInstance>
