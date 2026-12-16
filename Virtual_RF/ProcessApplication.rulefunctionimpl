@@ -12,7 +12,7 @@
       <act id="1_2" colId="2" expr="creditcardapplication.CardIssued.Id=&quot;Debit&quot;"/>
       <act id="1_3" colId="3" expr="creditcardapplication.CardIssued.InterestRate=10"/>
       <act id="1_4" colId="4" expr="creditcardapplication.CardIssued.DefaultRate=8"/>
-      <act id="1_6" colId="6" expr="&quot;Limited Purpose&quot;" displayValue="Limited Purpose"/>
+      <act id="1_6" colId="6" expr="&quot;Limited Purposee&quot;"/>
     </rule>
     <rule id="2">
       <md/>
