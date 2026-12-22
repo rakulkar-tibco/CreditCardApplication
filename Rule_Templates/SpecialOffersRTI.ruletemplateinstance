@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <RuleTemplateInstance id="45BF1B6B-DD12-A0F6-4745-C93362656785" name="SpecialOffersRTI" implementsPath="/Rule_Templates/SpecialOffers" priority="5" description="SpecialOffersRTI">
   <filter id="1538f164-9a91-4f42-b7b2-19a1e9682116" matchType="any">
-    <filter id="3db5c38f-67d9-4a03-840a-410dbfdd1712" operator="equals">
+    <filter id="3db5c38f-67d9-4a03-840a-410dbfdd1712" operator="greater than">
       <link type="int" name="applicant.Age"/>
       <filterValue value="21"/>
     </filter>
