@@ -18,7 +18,6 @@
   </developers>
   <properties>
     <projectVersion>6.5.0</projectVersion>
-    <be.codegen>new</be.codegen>
   </properties>
   <build>
     <plugins>
